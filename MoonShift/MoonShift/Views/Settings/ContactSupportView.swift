@@ -28,7 +28,7 @@ struct ContactSupportView: View {
     }
 
     private let appName: String = "MoonShift"
-    private let backendURL: String = "https://feedback-worker.zzoutuo.workers.dev"
+    private let backendURL: String = "https://feedback-board.iocompile67692.workers.dev"
 
     var body: some View {
         NavigationStack {

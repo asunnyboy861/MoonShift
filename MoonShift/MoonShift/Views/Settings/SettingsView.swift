@@ -62,7 +62,7 @@ struct SettingsView: View {
     @State private var showingContactSupport = false
     @State private var showingHealthKitInfo = false
 
-    let githubUser: String = "zzoutuo"
+    let githubUser: String = "asunnyboy861"
     let appName: String = "MoonShift"
 
     private var appVersion: String {

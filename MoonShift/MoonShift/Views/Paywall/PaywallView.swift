@@ -41,7 +41,7 @@ struct PaywallView: View {
     @StateObject private var viewModel = PaywallViewModel()
     @EnvironmentObject private var purchaseManager: PurchaseManager
 
-    let githubUser: String = "zzoutuo"
+    let githubUser: String = "asunnyboy861"
     let appName: String = "MoonShift"
 
     var body: some View {
