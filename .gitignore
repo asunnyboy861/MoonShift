@@ -47,3 +47,10 @@ fastlane/test_output
 
 # Trae AI workspace
 Library/
+
+# Confidential ASO strategy files
+keytext*.md
+COMPETITOR_REPORT.md
+
+# Environment
+.env
